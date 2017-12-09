@@ -107,10 +107,9 @@ The user will crop out the bottom right-side of the video using the crop tool an
 
 ### Predictions
 
+We believe our users will be able to easily navigate our software due to our UI having a simple UI so that users will feel less intimidated. Due to the fact our software divides the video editing features into its own components, the cognitive load the user will have to use to figure out how to achieve specific tasks will be heavily reduced as not every option available in the software will be visible. This makes sure that there is less clutter in the window that could possibly affect the users’ divided attention.
 
-We believe our users will be able to easily navigate our software due to our UI having a simple UI so that users will feel less intimidated. Due to the fact our software divides the video editing features into its own components, the cognitive load the user will have to use to figure out how to achieve specific tasks will be heavily reduced as not every option available in the software will be visible. This makes sure that there is less clutter in the window that could possibly affect the users’ divided attention. 
-Integration
-
+### Integration
 
 We had two main issues that came up during our user testing phase. After we observed the user using all of the different tools our suite offered, we noticed a few potential problems that would arise unless we corrected them. To do this we utilized the list of Nielsen’s revised heuristics:
 
