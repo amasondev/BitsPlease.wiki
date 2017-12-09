@@ -90,7 +90,6 @@ We are using Nielsen's heuristic evaluations to analyze usability in our interfa
 
 As designers, we run the danger of being biased by our familiarity to the project. We believe that heuristic evaluations will allow us to think about the interface more objectively. Comparing the UI against sets of criteria may reveal issues that otherwise wouldn't occur to us. To verify the strength of our implementation, we can incorporate heuristics as goals to be tested in user studies.
 
-
 To test our software’s efficiency for individual tasks, we gave our users three objectives to fulfill in their own time to measure how they navigate and understand the video suite. All the time restrictions were made to measure the usability of the interface with no competition amongst the participants. The purpose of these tasks is to observe how users were able to navigate and utilize the suite in order to complete the following tasks:
 
 **Task 1**
@@ -147,18 +146,19 @@ These are a couple heuristic reports we created from software issues which our u
 | Task 2 Slicer | H2-1 visibility of system status | The user was confused to see frames values. They knew only about following format - HH:MM:SS | 1 | Add some more labels to make certain functionalities more clear |
 | Task 3 Copper | H2-1 visibility of system status | User could not see some confirmation message when task was finished | 2 | Add a confirmation message to alert the user when task finishes |
 
+| [[Images/usertesting2.png]] |
+| :---: |
+| Screenshot of the downloader tool during user testing |
 
-Screenshot of the downloader tool during user testing
-
-[[Images/usertesting2.png]]
-  
+| [[Images/usertesting3.png]] |
+| :---: |
 Screenshot of the slicer tool during user testing
 
-[[Images/usertesting3.png]]
-  
-Screenshot of the cropper tool during user testing
+| [[Images/usertesting1.png]] |
+| :---: |
+| Screenshot of the cropper tool during user testing |
 
-[[Images/usertesting1.png]]
+
 
 
 ### Work in Progress Features
