@@ -59,6 +59,7 @@ We start by understanding the capabilities of our underlying video editing utili
 
 ## Wireframing
 The preliminary conceptualization of the features of the application in wireframe.
+[[https://github.com/veridiam/BitsPlease.wiki/blob/master/Images/EarlyWire1.jpg]]
 
 ## Development Model
 ### Program Used: Visual Studio
