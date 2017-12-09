@@ -58,7 +58,7 @@ We start by understanding the capabilities of our underlying video editing utili
 
 ## Wireframing
 The preliminary conceptualization of the features of the application in wireframe.
-![](Images/EarlyWire1.jpg)
+![](Images/EarlyWire1.jpg/filters:rotate(90))
 [[Images/01 Starting window.jpg]]
 [[Images/02 downloader.jpg]]
 [[Images/03 Converter.jpg]]
