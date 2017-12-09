@@ -156,7 +156,7 @@ Screenshot of the slicer tool during user testing
 Screenshot of the cropper tool during user testing
 
 
-## Work in Progress Features
+### Work in Progress Features
 The application launcher has yet to be implemented. The individual interfaces of the application were focused on. In addition, the ColourEffects was delayed due to it's relative priority to the application.
 
 ## Modifications
