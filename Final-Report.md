@@ -147,24 +147,16 @@ These are a couple heuristic reports we created from software issues which our u
 | Task 2 Slicer | H2-3 user control and freedom | Slider does not always react on typed values on the text field | 3 | Fix the sliders to move according to the text fields input values |
 | Task 2 Slicer | H2-1 visibility of system status | The user was confused to see frames values. They knew only about following format - HH:MM:SS | 1 | Add some more labels to make certain functionalities more clear |
 | Task 3 Copper | H2-1 visibility of system status | User could not see some confirmation message when task was finished | 2 | Add a confirmation message to alert the user when task finishes |
-	
-
-
-
-
-
-  
 
 
 Screenshot of the downloader tool during user testing
-
-
+[[images/usertesting2.jpg]]
   
- 
 Screenshot of the slicer tool during user testing
-
+[[images/usertesting3.jpg]]
   
 Screenshot of the cropper tool during user testing
+[[images/usertesting1.jpg]]
 
 
 ### Work in Progress Features
