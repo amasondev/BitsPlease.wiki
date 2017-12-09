@@ -146,6 +146,8 @@ These are a couple heuristic reports we created from software issues which our u
 | Task 2 Slicer | H2-1 visibility of system status | The user was confused to see frames values. They knew only about following format - HH:MM:SS | 1 | Add some more labels to make certain functionalities more clear |
 | Task 3 Copper | H2-1 visibility of system status | User could not see some confirmation message when task was finished | 2 | Add a confirmation message to alert the user when task finishes |
 
+## Interface Screenshots
+
 | [[Images/usertesting2.png]] |
 | :---: |
 | Screenshot of the downloader tool during user testing |
@@ -158,8 +160,15 @@ Screenshot of the slicer tool during user testing
 | :---: |
 | Screenshot of the cropper tool during user testing |
 
+## Other Screenshots
 
+Visibility of status was particularly important in cases where we 1) asked the user to wait for a process, or 2) used modes. Two prominent examples of this were in the downloader tool, shown below.
 
+1) When the user finishes inputting a URL, that URL is automatically checked and accessed by the interface. A "busy" indicator displays for when data about the video is being retrieved:
+[[Images/downloadwaiting.png]]
+
+2) The "Audio Only" mode. When this mode is ticked, Audio Formats appear, and Video Qualities become disabled, as they are mutually exclusive:
+[[Images/videodownloaderaudio.png]]
 
 ### Work in Progress Features
 The application launcher, as a window with all the individual applications as icons, has yet to be implemented. Nonetheless, the components are represented individually and meet our core idea of a modular application. The individual interfaces of the application were focused on. In addition, the ColourEffects was delayed due to it's relative priority to the application.
