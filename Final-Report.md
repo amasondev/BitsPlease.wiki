@@ -81,11 +81,15 @@ As designers, we run the danger of being biased by our familiarity to the projec
 
 
 To test our software’s efficiency for individual tasks, we gave our users three objectives to fulfill in their own time to measure how they navigate and understand the video suite. All the time restrictions were made to measure the usability of the interface with no competition amongst the participants. The purpose of these tasks is to observe how users were able to navigate and utilize the suite in order to complete the following tasks:
+
 **Task 1**
 The user should open up the downloader and download the video from the following URL: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+
 The file should be saved to the desktop and name the video file “one.mp4”
+
 **Task 2**
 Following the previous task, the user now has a video file called “one.mp4” with a length of 00:03:32 save to the desktop. The next step is to have the user open up the slicer to cut out a fragment from 00:00:43 to 00:01:00 and save it to the desktop.
+
 **Task 3**
 The user will crop out the bottom right-side of the video using the crop tool and save the video to the desktop.
 
