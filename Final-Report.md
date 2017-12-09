@@ -64,7 +64,7 @@ The preliminary conceptualization of the features of the application in wirefram
 [[Images/03 Converter.jpg]]
 [[Images/04 slice.jpg]]
 [[Images/Wireframes-05.jpg]]
-[[Images/Wireframe2-06.jpg]]
+[[Images/Wireframes-06.jpg]]
 [[Images/Wireframes-07.jpg]]
 
 
