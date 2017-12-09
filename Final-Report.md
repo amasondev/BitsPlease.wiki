@@ -151,6 +151,10 @@ Screenshot of the slicer tool during user testing
   
 Screenshot of the cropper tool during user testing
 
+
+## Work in Progress Features
+The application launcher has yet to be implemented. The individual interfaces of the application were focused on. In addition, the ColourEffects was delayed due to it's relative priority to the application.
+
 ## Modifications
 
 
@@ -158,6 +162,3 @@ Based on our feedback from our user testing heuristics and group discussions we 
 
 
 Early designs utilized a dark colour scheme similar to those seen in popular video editing suites such as Adobe Premiere. We shifted the design towards a native colour scheme and presentation for a few reasons. Firstly, our multi-tasking workflow design necessitates our users incorporating existing operating system applications such as the File Explorer into their workflow. Our UI should look as close to native as possible to encourage this behaviour. Secondly, we found that our users who were intimidated by existing video editing software associated that anxiety with the dark colour palettes those interfaces used. If our applications look similar to the ones they use every day in their operating system, our users should be less intimidated by the concept of video editing.
-
-## Work in Progress Features
-The application launcher has yet to be implemented. The individual interfaces of the application were focused on. In addition, the Colour
