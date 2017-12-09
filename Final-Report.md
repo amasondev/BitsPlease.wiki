@@ -1,15 +1,12 @@
 # IAT 351 Final Project Report
-### Bianca, Alex, Erik, Annie, George
- 
-
-
-
+### Bianca Pricop, Alex Mason, Erik Pomarede, Annie Ho, George Krutous
 
 ## Project Proposal
 ### The Opportunity 
 In the fast-moving world of online media, video content has become ubiquitous. The current set of tools designed for editing video content is not suited for the nature of this new world. Non-linear editing systems (NLEs) are large, expensive pieces of software which require training and high-end hardware to use. Many editing software such as Adobe After Effects and Final Cut are difficult programs to use for new or casual users due to so many options and complicated interface you need to understand to do simple things. For social media where some might, for example, want to post a simple edit of an existing piece of content, these NLEs are too high-investment. Our team saw this as an opportunity to create a software that is cut-up into different, smaller, and easier interfaces that specialize in one editing feature that users can easily understand and use. 
 ### The Goal
 Our vision for this project is to create a straightforward, efficient, and clean software that will allow beginner and casual content creators to have a platform in which they can quickly and easily make their ideas come to life. This will act as a go-to platform for our target users which will allow them to more easily transition to more complex software if they wish to do more sophisticated editing. We propose a modularized suite of software designed for non-professionals to create low-investment video content. The suite would take on the Unix philosophy of "do one job and do it well" and apply it to video production software. Individual programs might include, for example, a sequencer, a cropper, an audio mixer, or an effects applier. Many of these video tasks, such as cropping, do not require the computationally-expensive task of re-encoding. The software would integrate via multi-tasking features of the operating system, such as drag-and-drop. We believe the separation of tasks into dedicated applications would improve usability by reducing the number of potential actions presented to the user. 
+
 ## Preliminary Analysis
 ### The Method: Personal Interviews
 Our idea for this project stemmed from our own experiences and people we know who have or had a desire to do simple video editing tasks that were difficult to do with current video editing softwares which are not beginner friendly. Instead of creating a questionnaire or survey, we decided on hosting interviews in order to get more in-depth answers for our preliminary analysis to better gauge what exactly users were looking for in an editing software. One of the advantages of using the personal interview for this project was the fact that we had the opportunity for feedback a we could provide direct feedback to our interviewees and answer any questions they had about ours. The most important part of the personal interview was using the probing technique in order to get the interviewee to answer our questions completely, freely, and relevantly. During the interviews we recorded the interviewees’ answers to questions, and extrapolated from their answers in order to come up with our design approach and development model. 
@@ -59,7 +56,15 @@ We start by understanding the capabilities of our underlying video editing utili
 
 ## Wireframing
 The preliminary conceptualization of the features of the application in wireframe.
-![](https://github.com/veridiam/BitsPlease.wiki/blob/master/Images/EarlyWire1.jpg)
+[[Images/EarlyWire1.jpg]]
+[[Images/01 Starting window.jpg]]
+[[Images/02 downloader.jpg]]
+[[Images/03 Converter.jpg]]
+[[Images/04 slice.jpg]]
+[[Images/Wireframes-05.jpg]]
+[[Images/Wireframe2-06.jpg]]
+[[Images/Wireframes-07.jpg]]
+
 
 ## Development Model
 ### Program Used: Visual Studio
