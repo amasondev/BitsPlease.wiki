@@ -51,7 +51,8 @@ Our approach is iterative, undertaking the following steps:
 * Sketch/storyboard the workflow 
 * Implement tasks in code and interface 
 * User test new features for efficiency and UX 
-* Revise and re-iterate steps 3-6 
+* Revise and re-iterate steps 3-6
+
 We start by understanding the capabilities of our underlying video editing utility, ffmpeg. We initially implement the core variables we need to pass into its arguments as simple UI elements such as sliders and textboxes. From there, we evaluate how we can improve the interaction from a usability perspective. In the case of the Cropper tool, we looked at existing paradigms used for cropping images such as Photoshop and GIMP. We then applied those paradigms as new UI widgets which pass the corresponding variables into ffmpeg, resulting in a better user experience. Combining this process with our iterative design method above, we are able to quickly establish functionality and iteratively improve usability.
 
 ## Wireframing
