@@ -178,5 +178,8 @@ The application launcher, as a window with all the individual applications as ic
 
 Based on our feedback from our user testing heuristics and group discussions we changed the following aspects of our video editing suite:
 
+Early designs utilized a dark colour scheme similar to those seen in popular video editing suites such as Adobe Premiere. Below is an example of a wireframe exploring darker colours:
 
-Early designs utilized a dark colour scheme similar to those seen in popular video editing suites such as Adobe Premiere. We shifted the design towards a native colour scheme and presentation for a few reasons. Firstly, our multi-tasking workflow design necessitates our users incorporating existing operating system applications such as the File Explorer into their workflow. Our UI should look as close to native as possible to encourage this behaviour. Secondly, we found that our users who were intimidated by existing video editing software associated that anxiety with the dark colour palettes those interfaces used. If our applications look similar to the ones they use every day in their operating system, our users should be less intimidated by the concept of video editing.
+[[Images/Colour scheme-02.jpg]]
+
+We shifted the design towards a native colour scheme and presentation for a few reasons. Firstly, our multi-tasking workflow design necessitates our users incorporating existing operating system applications such as the File Explorer into their workflow. Our UI should look as close to native as possible to encourage this behaviour. Secondly, we found that our users who were intimidated by existing video editing software associated that anxiety with the dark colour palettes those interfaces used. If our applications look similar to the ones they use every day in their operating system, our users should be less intimidated by the concept of video editing.
