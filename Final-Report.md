@@ -4,6 +4,7 @@
 ## Project Proposal
 ### The Opportunity 
 In the fast-moving world of online media, video content has become ubiquitous. The current set of tools designed for editing video content is not suited for the nature of this new world. Non-linear editing systems (NLEs) are large, expensive pieces of software which require training and high-end hardware to use. Many editing software such as Adobe After Effects and Final Cut are difficult programs to use for new or casual users due to so many options and complicated interface you need to understand to do simple things. For social media where some might, for example, want to post a simple edit of an existing piece of content, these NLEs are too high-investment. Our team saw this as an opportunity to create a software that is cut-up into different, smaller, and easier interfaces that specialize in one editing feature that users can easily understand and use. 
+
 ### The Goal
 Our vision for this project is to create a straightforward, efficient, and clean software that will allow beginner and casual content creators to have a platform in which they can quickly and easily make their ideas come to life. This will act as a go-to platform for our target users which will allow them to more easily transition to more complex software if they wish to do more sophisticated editing. We propose a modularized suite of software designed for non-professionals to create low-investment video content. The suite would take on the Unix philosophy of "do one job and do it well" and apply it to video production software. Individual programs might include, for example, a sequencer, a cropper, an audio mixer, or an effects applier. Many of these video tasks, such as cropping, do not require the computationally-expensive task of re-encoding. The software would integrate via multi-tasking features of the operating system, such as drag-and-drop. We believe the separation of tasks into dedicated applications would improve usability by reducing the number of potential actions presented to the user. 
 
@@ -71,7 +72,9 @@ The preliminary conceptualization of the features of the application in wirefram
 ### Program Used: Visual Studio
 
 The bulk of our video operations will be performed by the open source library FFMPEG, which has a command line interface. Operations will be queued up by the UI and performed when the user saves their output. To display the video previewer, we will need to use another library such as libmpv. An example of libmpv in use with C# language and WinForms can be found here. C# WinForms and WPF applications are quick to develop and have a native-look, which will be important for our usability as we intend for existing operating system applications such as the file explorer to be an integral part of our interoperability.
+
 We intend to use the agile software engineering method to develop each individual application. Since functionality may be moved from one application to another, or to an entirely new application, an iterative approach is required. For example, the decision to separate video cutting and sequencing into two separate applications came out of the usability design of the sequencer interface.
+
 We intend to implement the following components in our project:
 * Sequencer
 * Clipper
@@ -84,6 +87,7 @@ We intend to implement the following components in our project:
 ### Method: Heuristic Evaluation
 
 We are using Nielsen's heuristic evaluations to analyze usability in our interface. Nielsen's heuristics cover a broad range of concepts, such as "error prevention rather than error messages", and "information should appear in a natural and logical order". We used them to assess our overall interface, as well as more granular interactions within it. Heuristic evaluations are a flexible way to plan and reflect on our design process.
+
 As designers, we run the danger of being biased by our familiarity to the project. We believe that heuristic evaluations will allow us to think about the interface more objectively. Comparing the UI against sets of criteria may reveal issues that otherwise wouldn't occur to us. To verify the strength of our implementation, we can incorporate heuristics as goals to be tested in user studies.
 
 
