@@ -150,13 +150,16 @@ These are a couple heuristic reports we created from software issues which our u
 
 
 Screenshot of the downloader tool during user testing
-[[Images/usertesting2.jpg]]
+
+[[Images/usertesting2.png]]
   
 Screenshot of the slicer tool during user testing
-[[Images/usertesting3.jpg]]
+
+[[Images/usertesting3.png]]
   
 Screenshot of the cropper tool during user testing
-[[Images/usertesting1.jpg]]
+
+[[Images/usertesting1.png]]
 
 
 ### Work in Progress Features
