@@ -19,27 +19,27 @@ During the personal interviews, we wanted to ask questions that addressed how th
 
 1. What is your age?
 >23
-1. What is your highest level of education?
+2. What is your highest level of education?
 >High School
-1. Roughly how many hours a week do you use a computer/laptop?
+3. Roughly how many hours a week do you use a computer/laptop?
 >Around 30 hours
-1. How frequently do you download videos/music?
+4. How frequently do you download videos/music?
 >Every week
-1. Have you previously used any video editing software (Ex. After Effects, Sony Vegas, etc.)? If so, which editing software(s) have you used?
+5. Have you previously used any video editing software (Ex. After Effects, Sony Vegas, etc.)? If so, which editing software(s) have you used?
 >Yes, I have used Adobe Premiere Pro CS4/5/5.5/6
-1. What did/do you use the software for (Ex. make music videos, crop videos, etc.)?
+6. What did/do you use the software for (Ex. make music videos, crop videos, etc.)?
 >Generally, I used them to edit my gameplay screen recordings. I put them up on Youtube for everyone to see so I spend a lot of time editing the videos, not so much for special effects but mostly quality control, cropping, audio adjustments, etc. 
-1. On a scale from 1-10 how experienced are you with that software, with 1 being inexperienced and 10 being an expert?
+7. On a scale from 1-10 how experienced are you with that software, with 1 being inexperienced and 10 being an expert?
 >I would say I’m around a 7 due to the fact I’ve been using the software for a few years now.
-1. Did you feel the software was beginner-friendly when you first started?
+8. Did you feel the software was beginner-friendly when you first started?
 >In the beginning it was a bit challenging, but not too daunting for me personally. I’m more tech-savvy so I found it simple, but I know a couple friends who didn’t want to bother learning it.
-1. Did you need to look up online tutorials in order to use the software(s)? If so roughly how many hours did you spend on them?
+9. Did you need to look up online tutorials in order to use the software(s)? If so roughly how many hours did you spend on them?
 >Yes, around one hour approximately for more advanced effects
-1. What did/do you like most about the previous software(s)?
+10. What did/do you like most about the previous software(s)?
 >I liked that there was frequent autosaves integrated in the suite because sometimes I would forget and it prevented me from losing my progress. Another thing I like is the efficient use of hot-keys as they help make editing faster. The editing tools felt easy to use once I figured out how to utilize them.
-1. What did/do you dislike the most about the previous software(s)?
+11. What did/do you dislike the most about the previous software(s)?
 >Some of the editing functions were hard to find initially. The software also crashed a lot so that was pretty annoying. 
-1. What feature would you have liked the software(s) to have when you were using it?
+12. What feature would you have liked the software(s) to have when you were using it?
 >As beginner-friendly as it was, I think that some sort of tutorial or guide for using some of the more complicated tools would be helpful, rather than relying on outside resources.
 
 
