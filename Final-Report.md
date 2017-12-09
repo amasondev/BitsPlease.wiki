@@ -114,16 +114,16 @@ We believe our users will be able to easily navigate our software due to our UI 
 We had two main issues that came up during our user testing phase. After we observed the user using all of the different tools our suite offered, we noticed a few potential problems that would arise unless we corrected them. To do this we utilized the list of Nielsen’s revised heuristics:
 
 
- H2-1 visibility of system status
- H2-2 match between system and real world
- H2-3 user control and freedom
- H2-4 consistency and standards
- H2-5 error prevention
- H2-6 recognition rather than recall
- H2-7 Flexibility and efficiency of use
- H2-8 Aesthetic and minimalist design
- H2-9 Help users recognize, diagnose and recover from errors
- H2-10 Help and documentation 
+*  **H2-1** visibility of system status
+*  **H2-2** match between system and real world
+*  **H2-3** user control and freedom
+*  **H2-4** consistency and standards
+*  **H2-5** error prevention
+*  **H2-6** recognition rather than recall
+*  **H2-7** Flexibility and efficiency of use
+*  **H2-8** Aesthetic and minimalist design
+*  **H2-9** Help users recognize, diagnose and recover from errors
+*  **H2-10** Help and documentation 
 
 
 These are a couple heuristic reports we created from software issues which our users encountered:
