@@ -58,7 +58,7 @@ We start by understanding the capabilities of our underlying video editing utili
 
 ## Wireframing
 The preliminary conceptualization of the features of the application in wireframe.
-![](Images/EarlyWire1.jpg/filters:rotate(90))
+[[Images/EarlyWire1.jpg]]
 [[Images/01 Starting window.jpg]]
 [[Images/02 downloader.jpg]]
 [[Images/03 Converter.jpg]]
@@ -150,13 +150,13 @@ These are a couple heuristic reports we created from software issues which our u
 
 
 Screenshot of the downloader tool during user testing
-[[Images/usertesting2.png]]
+[[Images/usertesting2.jpg]]
   
 Screenshot of the slicer tool during user testing
-[[Images/usertesting3.png]]
+[[Images/usertesting3.jpg]]
   
 Screenshot of the cropper tool during user testing
-[[Images/usertesting1.png]]
+[[Images/usertesting1.jpg]]
 
 
 ### Work in Progress Features
